@@ -9,3 +9,4 @@ parts:
       - file: lectures/lecture03
       - file: lectures/lecture04
       - file: lectures/lecture05
+      - file: lectures/lecture06
