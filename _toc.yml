@@ -11,3 +11,4 @@ parts:
       - file: lectures/lecture05
       - file: lectures/lecture06
       - file: lectures/lecture07
+      - file: lectures/lecture08
